@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Rahmath 👋
 
-<!--
-**mir447/mir447** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist currently developing my skills in Data Science and Generative AI at Innomatics.
 
-Here are some ideas to get you started:
+## About Me
+- Final-year B.Tech CSE student
+- Interested in Machine Learning and Generative AI
+- Learning through hands-on projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python
+- SQL
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Machine Learning
+- Generative AI (currently learning)
+
+## Featured Project
+### Bike Market Analysis
+An end-to-end data analytics project covering web scraping, data cleaning, feature engineering, visualization and business insights.
+
+[View Project](https://github.com/mir447/Bike-Market-Analysis)
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/mir-rahmath-ali-0133773a8
